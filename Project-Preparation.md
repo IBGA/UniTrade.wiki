@@ -23,5 +23,22 @@ Most documentation will be written here in [the project wiki](https://github.com
 We also have a team Discord server for more regular discussion and key updates. For key updates, team members are free to create dedicated channels or threads to facilitate coordination.
 ### 3.3 - Project Tracking
 For project tracking and version control, we will be using Github to share and develop the code base within the group. We will also be using [GitHub’s issue tracker tool](https://github.com/Charles-Spencer-Blancas/ECSE428-Project/issues) to document any errors/bugs found within our code base, as well as to conveniently assign tasks to group members in order to resolve these issues. The issue tracker is also linked to [our GitHub Projects Page](https://github.com/users/Charles-Spencer-Blancas/projects/3), to facilitate linking issues and tasks to user stories.
+
+The team members will decide which tasks or backlog entries they will take on. At their own discretion, they may create subtasks to an existing task or user story. The scrum master will submit weekly the tasks or backlog entries that are in progress and completed.
 ## 4 - Scrum Masters
+Sprint 1: Charles Blancas, 261001530, charles.blancas@mail.mcgill.ca
+Sprint 2:
 ## 5 - Done Checklist
+- [ ] All backlog entries and related tasks for this sprint are in the 'Done' column in GitHub Projects
+- [ ] All code for backlog entries and related tasks for this sprint are merged into main
+- [ ] All known bugs that are denoted to be fixed for this sprint are fixed. Known bugs to be fixed in future sprints are reviewed and documented
+- [ ] Unit tests have been written and run and succeed as part of the build process
+- [ ] All previous automated unit tests still succeed
+- [ ] Code builds successfully
+- [ ] All story specific acceptance tests succeed
+- [ ] All story normal and alternate flow story tests are automated and run as part of the build process
+- [ ] All previous automated story tests still succeed
+- [ ] Any story specific non functional acceptance criteria pass
+- [ ] All code changes have been properly documented in the project repository
+- [ ] Any relevant documentation (e.g. wiki, developer documentation) has been updated to reflect the code changes
+- [ ] Any necessary updates to GitHub Projects have been made to reflect the completion of the sprint
