@@ -27,6 +27,7 @@ For project tracking and version control, we will be using Github to share and d
 The team members will decide which tasks or backlog entries they will take on. At their own discretion, they may create subtasks to an existing task or user story. The scrum master will submit weekly the tasks or backlog entries that are in progress and completed.
 ## 4 - Scrum Masters
 Sprint 1: Charles Blancas, 261001530, charles.blancas@mail.mcgill.ca
+
 Sprint 2:
 ## 5 - Done Checklist
 - [ ] All backlog entries and related tasks for this sprint are in the 'Done' column in GitHub Projects
