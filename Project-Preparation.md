@@ -43,3 +43,13 @@ Sprint 2: Charles Blancas, 261001530, charles.blancas@mail.mcgill.ca (may be sub
 - [ ] All code changes have been properly documented in the project repository
 - [ ] Any relevant documentation (e.g. wiki, developer documentation) has been updated to reflect the code changes
 - [ ] Any necessary updates to GitHub Projects have been made to reflect the completion of the sprint
+
+##6 - Groomed features
+- #15 Register user account => `ID015_Register_user_account.feature`
+- #17 Create new item posting => `ID017_Create_new_item_posting.feature`
+- #19 Browse items by university and course => `ID019_Browse_items_by_university_and_course.feature`
+- #20 Login user => `ID020_Login_user.feature`
+- #21 Browse all items => `ID021_Browse_all_items.feature`
+- #24 Add university to system => `ID024_Add_new_university.feature`
+- #25 Add course to system => `ID025_Add_new_course.feature`
+
