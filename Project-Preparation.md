@@ -28,7 +28,7 @@ The team members will decide which tasks or backlog entries they will take on. A
 ## 4 - Scrum Masters
 Sprint 1: Charles Blancas, 261001530, charles.blancas@mail.mcgill.ca
 
-Sprint 2:
+Sprint 2: Charles Blancas, 261001530, charles.blancas@mail.mcgill.ca (may be subject to change)
 ## 5 - Done Checklist
 - [ ] All backlog entries and related tasks for this sprint are in the 'Done' column in GitHub Projects
 - [ ] All code for backlog entries and related tasks for this sprint are merged into main
