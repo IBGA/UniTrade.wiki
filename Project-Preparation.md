@@ -1,9 +1,9 @@
 # Project Preparation
 ## 1 - Product Backlog
-The product backlog is described in [this GitHub Projects Page](https://github.com/users/Charles-Spencer-Blancas/projects/3). Feature files are currently in a folder called [features](https://github.com/Charles-Spencer-Blancas/ECSE428-Project/tree/main/features), but they will be moved inside the testing folder once that is set up.
+The product backlog is described in [this GitHub Projects Page](https://github.com/orgs/IBGA/projects/4). Feature files are currently in a folder called [features](https://github.com/IBGA/UniTrade/tree/main/features), but they will be moved inside the testing folder once that is set up.
 ## 2 - Release Pipeline
 ### 2.1 - Source Control
-Our team will be using [this GitHub repository](https://github.com/Charles-Spencer-Blancas/ECSE428-Project) for source control. Source code, unit tests, automated acceptance tests, and project documentation will be kept in source control.
+Our team will be using [this GitHub repository](https://github.com/IBGA/UniTrade) for source control. Source code, unit tests, automated acceptance tests, and project documentation will be kept in source control.
 ### 2.2 - Build
 The current plan is to use GitHub Actions as the build tool for this project. This tool will launch automated unit and story tests as part of the build process. This will be set up during the sprint, so this may be changed depending on the team's feedback during the setup process.
 ### 2.3 - Continuous Integration
@@ -18,11 +18,11 @@ A planning meeting will be held during the first few days of each sprint
 
 A retrospective meeting and a demo meeting will be held on Discord at the end of each sprint.
 ### 3.2 - Technical Knowledge Sharing
-Most documentation will be written here in [the project wiki](https://github.com/Charles-Spencer-Blancas/ECSE428-Project/wiki). We also have a shared Google Drive Folder for larger files, which will be linked in this wiki if necessary.
+Most documentation will be written here in [the project wiki](https://github.com/IBGA/UniTrade/wiki). We also have a shared Google Drive Folder for larger files, which will be linked in this wiki if necessary.
 
 We also have a team Discord server for more regular discussion and key updates. For key updates, team members are free to create dedicated channels or threads to facilitate coordination.
 ### 3.3 - Project Tracking
-For project tracking and version control, we will be using Github to share and develop the code base within the group. We will also be using [GitHub’s issue tracker tool](https://github.com/Charles-Spencer-Blancas/ECSE428-Project/issues) to document any errors/bugs found within our code base, as well as to conveniently assign tasks to group members in order to resolve these issues. The issue tracker is also linked to [our GitHub Projects Page](https://github.com/users/Charles-Spencer-Blancas/projects/3), to facilitate linking issues and tasks to user stories.
+For project tracking and version control, we will be using Github to share and develop the code base within the group. We will also be using [GitHub’s issue tracker tool](https://github.com/IBGA/UniTrade/issues) to document any errors/bugs found within our code base, as well as to conveniently assign tasks to group members in order to resolve these issues. The issue tracker is also linked to [our GitHub Projects Page](https://github.com/orgs/IBGA/projects/4), to facilitate linking issues and tasks to user stories.
 
 The team members will decide which tasks or backlog entries they will take on. At their own discretion, they may create subtasks to an existing task or user story. The scrum master will submit weekly the tasks or backlog entries that are in progress and completed.
 ## 4 - Scrum Masters
