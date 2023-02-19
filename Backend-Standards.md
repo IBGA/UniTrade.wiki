@@ -3,7 +3,6 @@ This page is a documentation on the latest backend standards.
 ## Main things to note
 
 - Use GitHub copilot.
-- Don't trust GitHub copilot.
 - Anytime you are working with IDs, use the boxed type `Long` instead of the primitive `long`. This includes the model (Change it if you have to).
 - Always have braces `{}` wrapping blocks, even if its a single statement `if`/`for`/`while` block.
 - Don't use `var`. Java is a strongly typed language so embrace it.
@@ -105,7 +104,7 @@ Unauthorized access | 401 Unauthorized
 </body>
 </html>
 
-Second, notice how the message I am returning is 
+Second, the exception message that is returned to the front end should be descriptive, highlighting the parameter(s) that caused the exception, ie `"Email '%s' already exists in system"` and  `"University with id '%d' not found"`.
 
 ### Success responses
 
