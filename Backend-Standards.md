@@ -64,18 +64,18 @@ Inside the person service class:
             List<Long> enrolledCoursesIds,
             Long universityId) {
 
-        // Validate input syntax (Error -> 400)
+        // Validate input isn't null or blank (Error -> 400)
         if (email == null || email.isEmpty()) {
             throw new ServiceLayerException(HttpStatus.BAD_REQUEST, "Email cannot be null or empty");
         }
 
-        // Validate that email and username are unique (Error -> 409)
+        // Validate that email is unique (Error -> 409)
         if (personRepository.findByEmail(email) != null) {
             throw new ServiceLayerException(HttpStatus.CONFLICT,
                     String.format("Email '%s' already exists in system", email));
         }
 
-        // Validate that university and courses exist (Error -> 404)
+        // Validate that university exists (Error -> 404)
         if (universityRepository.findById(universityId).orElse(null) == null) {
             throw new ServiceLayerException(HttpStatus.NOT_FOUND,
                     String.format("University with id '%d' not found", universityId));
