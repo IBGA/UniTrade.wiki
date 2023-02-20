@@ -123,4 +123,30 @@ Resource created successfully | 201 Created
 </body>
 </html>
 
+## Annotations
+### Mapping URL
+- The mapping url is always lower case.
+- The mapping url should never have parameters as data is shared through the body only.
+- The mapping should be the entity itself, unless the endpoint is supposed to be more complicated, ie the update enrolled courses endpoint for a person can be mapped to url `/person/courses`
 
+### Response status
+Each controller method defines which HTTP code is considered the 'success' case. In our scenario, we only have `CREATED` and `OK`
+`@ResponseStatus(HttpStatus.CREATED)` For creating resources and `@ResponseStatus(HttpStatus.OK)` for everything else.
+
+
+### Api responses
+For each controller methods, you define the possible responses that can arise from the endpoints.
+**You can define the responses at the class level if all methods share these responses**
+```java
+@RestController
+@ApiResponses(value = {
+        @ApiResponse(responseCode = "201", description = "Person created"),
+        @ApiResponse(responseCode = "400", description = "Invalid input"),
+        @ApiResponse(responseCode = "404", description = "Referenced resource not found"),
+        @ApiResponse(responseCode = "409", description = "Unique constraint violation")
+})
+public class PersonRestController {
+    // ...
+}
+```
+Next, for each controller method, you 
