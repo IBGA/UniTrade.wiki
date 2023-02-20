@@ -130,7 +130,7 @@ Resource created successfully | 201 Created
 - The mapping should be the entity itself, unless the endpoint is supposed to be more complicated, ie the update enrolled courses endpoint for a person can be mapped to url `/person/courses`
 
 ### Response status
-Each controller method defines which HTTP code is considered the 'success' case. In our scenario, we only have `CREATED` and `OK`
+Each controller method defines which HTTP code is considered the 'success' case. In our scenario, we only have `CREATED` and `OK`: 
 `@ResponseStatus(HttpStatus.CREATED)` For creating resources and `@ResponseStatus(HttpStatus.OK)` for everything else.
 
 
