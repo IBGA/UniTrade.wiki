@@ -108,7 +108,7 @@ Second, the exception message that is returned to the front end should be descri
 
 ### Success responses
 
-When there is no issues with the backend, return the following
+When there is no issues with the backend, return the following along the response body of the process.
 
 <html>
 <body>
