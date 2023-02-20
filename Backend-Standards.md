@@ -37,11 +37,7 @@ public ResponseEntity<PersonResponseDto> createPerson(@RequestBody PersonRequest
 ```
 And the below is a controller example of a get method
 ```java
-public ResponseEntity<PersonResponseDto> getPerson(@RequestBody PersonRequestDto body) {
-    return new ResponseEntity<PersonResponseDto>(
-            PersonResponseDto.createDto(personService.getPerson(body.getId())),
-            HttpStatus.CREATED);
-}
+
 ```
 Notice how we are only using the id of the body, and that we don't care if the other fields of `PersonRequestDto` were even sent in the request or not.
 
