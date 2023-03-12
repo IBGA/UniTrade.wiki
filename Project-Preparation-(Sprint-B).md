@@ -63,3 +63,9 @@ Product Owner: Alex Turianskyj, 261055525, alexandre.turianskyj@mail.mcgill.ca
 - #24 Add university to system => `ID024_Add_new_university.feature`
 
 ### Sprint B:
+- #18 Edit item posting => `ID018_Edit_item_posting.feature`
+- #20 Log in => `ID020_Log_in.feature`
+- #125 Create course => `ID125_Create_course.feature`
+- #126 Edit profile => `ID126_Edit_profile.feature`
+- #127 Moderate item posting => `ID127_Moderate_item_posting.feature`
+- #128 Add moderator => `ID128_Add_moderator.feature`
