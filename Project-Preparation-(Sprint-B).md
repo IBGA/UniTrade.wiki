@@ -1,6 +1,6 @@
 # Project Preparation
 ## 1 - Product Backlog
-The product backlog is described in [this GitHub Projects Page](https://github.com/orgs/IBGA/projects/4). Feature files are currently in a folder called [features](https://github.com/IBGA/UniTrade/tree/dev/features).
+The product backlog is described in [this GitHub Projects Page](https://github.com/orgs/IBGA/projects/4). Feature files are initially placed in the [features-untested](https://github.com/IBGA/UniTrade/tree/dev/features-untested) folder and are moved to the [features](https://github.com/IBGA/UniTrade/tree/dev/features) folder once there are corresponding step definitions.
 
 ## 2 - Release Pipeline
 ### 2.1 - Source Control
